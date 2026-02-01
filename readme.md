@@ -41,7 +41,7 @@ Contact
 
 These links have a hover color effect for better user interaction.
 
-3️⃣ Contact Information
+# 3️⃣ Contact Information
 
 **This section provides basic contact details:**
 
